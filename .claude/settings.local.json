@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:simplewebauthn.dev)",
+      "Bash(npm install:*)",
+      "Bash(dir \"C:\\\\Projects\\\\Pet Project\\\\app-passkey\\\\src\\\\main\\\\java\\\\com\\\\fariha\\\\apppasskey\"\" /s /b)",
+      "Bash(PGPASSWORD=postgres psql:*)",
+      "Bash(mvn test:*)",
+      "Bash(cmd /c:*)",
+      "Bash(cd:*)",
+      "Bash(cmd //c:*)",
+      "Bash(powershell.exe -Command \"cd ''C:\\\\Projects\\\\Pet Project\\\\app-passkey''; .\\\\mvnw.cmd test -Dspring.profiles.active=test 2>&1\")",
+      "Bash(powershell.exe -Command \"Get-Command java 2>&1\")"
+    ]
+  }
+}

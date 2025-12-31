@@ -1,0 +1,41 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/apppasskey_test
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: false
+    show-sql: false
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: test-client-id
+            client-secret: test-client-secret
+
+app:
+  jwt:
+    secret: test-secret-key-for-testing-purposes-only-256-bits-long
+    access-expiration: 900000
+    refresh-expiration: 604800000
+  cors:
+    allowed-origins: http://localhost:3000
+  webauthn:
+    rp-id: localhost
+    rp-name: Test App
+    origin: http://localhost:3000
+  rate-limiting:
+    enabled: false
+
+logging:
+  level:
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
